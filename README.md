@@ -26,3 +26,9 @@ Independent software studio building browser-based AI video, lip-sync, and print
 - Personalized Kids Storybooks from Real Photos (2026): https://doi.org/10.5281/zenodo.25240939
 - Printable 300 DPI Kids Book PDF Checklist (2026): https://doi.org/10.5281/zenodo.25240945
 - Bilingual Personalized Storybooks Guide (2026): https://doi.org/10.5281/zenodo.25240954
+- AI Video Generators With Synced Sound (2026): https://doi.org/10.5281/zenodo.25242729
+
+## Quick Spec Gists (December 2026)
+
+- AI Lip-Sync & Short-Video Tool Specs: https://gist.github.com/hrrcne/267d5e8ecb4a24dde92df2479e9e0cce
+- Personalized Kids Storybook 300 DPI Print Specs: https://gist.github.com/hrrcne/1e645feb050f4adbf85337b60dc370bc
