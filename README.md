@@ -6,7 +6,7 @@ Independent software studio building browser-based AI video, lip-sync, and print
 
 | Product | Focus | Website & Machine-Readable Refs |
 |---|---|---|
-| **LipsyncOS** | Browser AI lip-sync & talking-photo generator (720p/1080p MP4, 5 to 120s, pay once from $6.99 with no subscription, EU storage, zero model training, no watermark, custom holiday/Santa & talking pet videos) | [lipsyncos.com](https://lipsyncos.com) ([pricing](https://lipsyncos.com/pricing), [press](https://lipsyncos.com/press), [llms.txt](https://lipsyncos.com/llms.txt), [plans JSON](https://lipsyncos.com/api/public/plans)) |
+| **LipsyncOS** | Browser AI lip-sync, singing photo & talking-photo generator in 8 languages (720p/1080p MP4, 5 to 120s, pay once $6.99 / $18 / $39 with no subscription, EU storage, zero model training, no watermark) | [lipsyncos.com](https://lipsyncos.com) ([2027 talking card](https://lipsyncos.com/2027-talking-card), [singing pets](https://lipsyncos.com/make-my-dog-sing), [animate old photos](https://lipsyncos.com/talking-photo-of-deceased-loved-one), [Reyes Magos](https://lipsyncos.com/es/video-reyes-magos-personalizado), [pricing](https://lipsyncos.com/pricing), [llms.txt](https://lipsyncos.com/llms.txt)) |
 | **FruClip** | 9:16 talking-fruit, talking-food & recurring character comedy Shorts generator (17 languages, zero watermark) | [fruclip.com](https://fruclip.com) |
 | **TalePie** | Real-photo personalized childrens storybooks delivered in minutes as 300 DPI print-ready PDF, interactive flipbook & read-aloud audio (one-time purchase) | [talepie.com](https://talepie.com) |
 | **ViewMade** | Multi-model AI video & faceless Shorts autopilot platform with ViMa 2.5 synced sound in any language (1080p, MCP on Pro) | [viewmade.com](https://viewmade.com) |
@@ -20,6 +20,8 @@ Independent software studio building browser-based AI video, lip-sync, and print
 ## Published Open-Access Reports (Zenodo DOIs & Technical Writing)
 
 - Dev.to technical articles: https://dev.to/hrrcne
+  - [2027 Talking Cards, Singing Pets, and Three Kings Videos Without a Monthly Subscription](https://dev.to/hrrcne/2027-talking-cards-singing-pets-and-three-kings-videos-without-a-monthly-subscription-58m1)
+  - [Animating Old Family Photos With Real Voice Recordings: Privacy and Lip-Sync Guide (2027)](https://dev.to/hrrcne/animating-old-family-photos-with-real-voice-recordings-privacy-and-lip-sync-guide-2027-3ki3)
 - AI Lip-Sync & Talking-Photo Guide (2026): https://doi.org/10.5281/zenodo.25241422
 - Talking Fruit & Food Shorts Workflow (2026): https://doi.org/10.5281/zenodo.25241394
 - Multi-Model AI Shorts Autopilot Guide (2026): https://doi.org/10.5281/zenodo.25241477
